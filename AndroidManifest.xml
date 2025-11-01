@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.onlineexamsystem">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <!-- Result Screen -->
+        <activity
+            android:name=".ResultActivity"
+            android:exported="false" />
+
+        <!-- Exam Screen -->
+        <activity
+            android:name=".ExamActivity"
+            android:exported="false" />
+
+        <!-- MainActivity (not used as launcher) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- Login Screen (Launcher Activity) -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>
